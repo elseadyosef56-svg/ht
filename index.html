@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yosef System Technology - خدمات تقنية المعلومات والبرمجة الاحترافية | Professional IT & Programming Services">
+  <title>Yosef System Technology (YST) | خدمات تقنية احترافية</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">◇</span>
+        <span class="logo-text">Yosef System Technology (YST)</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="ar">عربي</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+      <div class="hero">
+        <h1 class="hero-title" data-ar="احصل على خدمات احترافية لتقنية المعلومات والبرمجة!" data-en="Get Professional IT & Programming Services!"></h1>
+        <button type="button" class="cta-btn" id="order-btn" data-ar="اطلب الآن" data-en="Order Now"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats Section -->
+  <section class="stats" id="stats">
+    <div class="stats-inner">
+      <div class="stat-card" data-animate>
+        <span class="stat-num" id="stat-orders">248</span>
+        <span class="stat-label" data-ar="طلب مكتمل" data-en="Orders Completed"></span>
+      </div>
+      <div class="stat-card" data-animate>
+        <span class="stat-num" id="stat-clients">156</span>
+        <span class="stat-label" data-ar="عميل سعيد" data-en="Happy Clients"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Modal -->
+  <div class="modal-overlay" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <h2 class="modal-title" id="modal-title" data-ar="اختر خدمتك" data-en="Choose Your Service"></h2>
+
+      <!-- Service Selector -->
+      <div class="service-selector">
+        <div class="service-tabs">
+          <button type="button" class="service-tab active" data-service="website" data-ar="تصميم مواقع: 48 ساعة" data-en="Website Design: 48 Hours">
+            <span class="tab-icon">🌐</span>
+            <span class="tab-text"></span>
+          </button>
+          <button type="button" class="service-tab" data-service="app" data-ar="إنشاء تطبيقات: حسب المشروع" data-en="App Development: Based on Project">
+            <span class="tab-icon">📱</span>
+            <span class="tab-text"></span>
+          </button>
+          <button type="button" class="service-tab" data-service="cards" data-ar="كروت عمل: 12 ساعة" data-en="Business Cards: 12 Hours">
+            <span class="tab-icon">💳</span>
+            <span class="tab-text"></span>
+          </button>
+          <button type="button" class="service-tab" data-service="qr" data-ar="رموز QR: 1 ساعة" data-en="QR Codes: 1 Hour">
+            <span class="tab-icon">📲</span>
+            <span class="tab-text"></span>
+          </button>
+          <button type="button" class="service-tab" data-service="systems" data-ar="إنشاء منظومات: حسب المشروع" data-en="Systems: Based on Project">
+            <span class="tab-icon">⚙️</span>
+            <span class="tab-text"></span>
+          </button>
+          <button type="button" class="service-tab" data-service="surveys" data-ar="استبيانات احترافية: حسب الأسئلة" data-en="Surveys: Based on Questions">
+            <span class="tab-icon">📋</span>
+            <span class="tab-text"></span>
+          </button>
+        </div>
+
+        <!-- Service Panels -->
+        <div class="service-panels">
+          <!-- Website Panel -->
+          <div class="service-panel active" data-panel="website">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&q=80" alt="Website" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="نوع التصميم" data-en="Design Type"></label>
+              <div class="option-grid">
+                <label class="option-card"><input type="radio" name="website_type" value="simple" checked><span data-ar="موقع بسيط" data-en="Simple Site"></span></label>
+                <label class="option-card"><input type="radio" name="website_type" value="interactive"><span data-ar="موقع تفاعلي" data-en="Interactive Site"></span></label>
+                <label class="option-card"><input type="radio" name="website_type" value="full"><span data-ar="موقع متكامل" data-en="Full Website"></span></label>
+              </div>
+              <label class="option-label" data-ar="خيارات إضافية" data-en="Additional Options"></label>
+              <div class="option-grid">
+                <label class="option-card"><input type="radio" name="website_hosting" value="with"><span data-ar="مع خبر واستضافة" data-en="With Hosting"></span></label>
+                <label class="option-card"><input type="radio" name="website_hosting" value="without" checked><span data-ar="بدون خبر واستضافة" data-en="Without Hosting"></span></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- App Panel -->
+          <div class="service-panel" data-panel="app">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&q=80" alt="App Development" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="نوع التطبيق" data-en="App Type"></label>
+              <div class="option-grid">
+                <label class="option-card"><input type="radio" name="app_type" value="full" checked><span data-ar="تطبيق كامل" data-en="Full App"></span></label>
+                <label class="option-card"><input type="radio" name="app_type" value="web"><span data-ar="تطبيق ويب" data-en="Web App"></span></label>
+                <label class="option-card"><input type="radio" name="app_type" value="ui"><span data-ar="واجهة فقط" data-en="UI Only"></span></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Cards Panel -->
+          <div class="service-panel" data-panel="cards">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&q=80" alt="Business Cards" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="تصميم الكارت" data-en="Card Design"></label>
+              <div class="option-grid">
+                <label class="option-card"><input type="radio" name="card_style" value="modern" checked><span data-ar="مودرن" data-en="Modern"></span></label>
+                <label class="option-card"><input type="radio" name="card_style" value="classic"><span data-ar="كلاسيكي" data-en="Classic"></span></label>
+                <label class="option-card"><input type="radio" name="card_style" value="custom"><span data-ar="مخصص" data-en="Custom"></span></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- QR Codes Panel -->
+          <div class="service-panel" data-panel="qr">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&q=80" alt="QR Codes" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="نوع المحتوى" data-en="Content Type"></label>
+              <div class="option-grid">
+                <label class="option-card"><input type="radio" name="qr_type" value="url" checked><span data-ar="رابط" data-en="URL"></span></label>
+                <label class="option-card"><input type="radio" name="qr_type" value="data"><span data-ar="بيانات" data-en="Data"></span></label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Systems Panel -->
+          <div class="service-panel" data-panel="systems">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="Systems" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="وصف المشروع" data-en="Project Description"></label>
+              <textarea name="systems_desc" class="form-input" rows="3" placeholder="اكتب وصف مختصر وعدد المستخدمين المتوقع..." data-placeholder-ar="اكتب وصف مختصر وعدد المستخدمين المتوقع..." data-placeholder-en="Brief description and expected number of users..."></textarea>
+            </div>
+          </div>
+
+          <!-- Surveys Panel -->
+          <div class="service-panel" data-panel="surveys">
+            <div class="panel-visual">
+              <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400&q=80" alt="Surveys" loading="lazy" width="400" height="250">
+            </div>
+            <div class="panel-options">
+              <label class="option-label" data-ar="عدد الأسئلة" data-en="Number of Questions"></label>
+              <select name="survey_questions" class="form-input">
+                <option value="5">1-5</option>
+                <option value="10" selected>6-10</option>
+                <option value="20">11-20</option>
+                <option value="50">21-50</option>
+                <option value="custom">50+</option>
+              </select>
+              <label class="option-label" data-ar="نوع الاستبيان" data-en="Survey Type"></label>
+              <select name="survey_type" class="form-input">
+                <option value="form" data-ar="استبيان نمطي" data-en="Standard Form">استبيان نمطي</option>
+                <option value="poll" data-ar="استطلاع رأي" data-en="Poll">استطلاع رأي</option>
+                <option value="feedback" data-ar="استبيان تقييم" data-en="Feedback">استبيان تقييم</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary" id="order-summary">
+        <h3 class="summary-title" data-ar="ملخص الطلب" data-en="Order Summary"></h3>
+        <div class="summary-content" id="summary-content"></div>
+        <button type="button" class="edit-summary-btn" id="edit-summary" data-ar="تعديل الخيارات" data-en="Edit Options"></button>
+      </div>
+
+      <!-- Customer Form -->
+      <form class="customer-form" id="customer-form">
+        <h3 class="form-section-title" data-ar="معلومات التواصل" data-en="Contact Information"></h3>
+        <div class="form-row">
+          <input type="text" name="fullname" class="form-input" required placeholder="الاسم الكامل" data-placeholder-ar="الاسم الكامل" data-placeholder-en="Full Name">
+        </div>
+        <div class="form-row">
+          <input type="tel" name="phone" class="form-input" required placeholder="رقم الهاتف" data-placeholder-ar="رقم الهاتف" data-placeholder-en="Phone Number">
+        </div>
+        <div class="form-row">
+          <input type="email" name="email" class="form-input" placeholder="البريد الإلكتروني (اختياري)" data-placeholder-ar="البريد الإلكتروني (اختياري)" data-placeholder-en="Email (Optional)">
+        </div>
+        <div class="form-row">
+          <textarea name="notes" class="form-input" rows="3" placeholder="ملاحظات إضافية" data-placeholder-ar="ملاحظات إضافية" data-placeholder-en="Additional Notes"></textarea>
+        </div>
+        <p class="security-note" data-ar="بياناتك آمنة بالكامل ولن يتم مشاركتها مع أي طرف ثالث." data-en="Your data is fully secure and will not be shared with any third party."></p>
+        <button type="submit" class="submit-btn" id="submit-btn" data-ar="إرسال الطلب عبر واتساب" data-en="Send Order via WhatsApp"></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success Message -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <span class="toast-text" data-ar="تم إرسال طلبك بنجاح! سنتواصل معك خلال 24 ساعة." data-en="Your order has been sent successfully! We will contact you within 24 hours."></span>
+  </div>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <h2 class="section-title" data-ar="ماذا يقول عملاؤنا" data-en="What Our Clients Say"></h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card" data-animate>
+        <p class="testimonial-text" data-ar="خدمة ممتازة وسرعة في التنفيذ. أنصح بالتعامل معهم." data-en="Excellent service and fast delivery. I highly recommend them."></p>
+        <span class="testimonial-author">— أحمد م.</span>
+      </div>
+      <div class="testimonial-card" data-animate>
+        <p class="testimonial-text" data-ar="تصميم احترافي واهتمام بالتفاصيل." data-en="Professional design and attention to detail."></p>
+        <span class="testimonial-author">— سارة ك.</span>
+      </div>
+      <div class="testimonial-card" data-animate>
+        <p class="testimonial-text" data-ar="تم تطبيق طلبي بدقة ضمن الوقت المحدد." data-en="My order was delivered accurately and on time."></p>
+        <span class="testimonial-author">— محمد ح.</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-text">© 2025 Yosef System Technology (YST)</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
